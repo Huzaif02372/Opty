@@ -1,0 +1,6 @@
+{
+  "name": "OPTIMUM NEW YEAR 2027 CARD GENERATOR",
+  "description": "Create personalized Optimum Happy New Year 2027 greeting cards with official community roles, local photo framing, 8 unique themes, and HD/Ultra HD PNG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
